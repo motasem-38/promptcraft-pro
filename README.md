@@ -4,6 +4,10 @@
 
 PromptCraft Pro is a portable model-aware prompt-engineering skill. Install it into a supported LLM harness, then ask it to design, adapt, or evaluate prompts.
 
+**Model-aware means:** the skill first asks which exact model, version, and platform/harness you will run the prompt on, then reads the current official prompting documentation published by that model's maker (for example OpenAI's docs for a GPT model, Anthropic's for Claude, Google's for Gemini) and writes the prompt based on it, citing the source and date checked. If browsing is unavailable or no official page is found, it says so and falls back to model-agnostic best practice instead of inventing model-specific claims.
+
+It works in three modes: **quick fix** for small edits to a working prompt, **full design** for new or important prompts (assumptions, ready-to-copy prompt, verification test cases, model notes), and **evaluation** for scoring an existing prompt against a rubric with findings and failure cases. Pattern references for extraction, grounded summarization, classification, coding-agent, and RAG prompts ship under `skills/promptcraft-pro/references/`, and Arabic requests are supported natively.
+
 PromptCraft Pro is open source and available for anyone to use, inspect, modify, and redistribute under the [MIT License](LICENSE).
 
 ## Install
@@ -96,6 +100,7 @@ This folder contains the public-facing informational pages for PromptCraft Pro, 
 - `privacy.html` — narrow privacy statement for PromptCraft Pro itself
 - `terms.html` — terms of service
 - `skills/promptcraft-pro/SKILL.md` — installable skill definition
+- `skills/promptcraft-pro/references/` — pattern references with before/after examples (extraction, summarization, classification, coding-agent, RAG)
 - `LICENSE` — MIT open-source license
 - `assets/style.css` — shared responsive styling
 
